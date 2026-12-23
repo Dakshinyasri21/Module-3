@@ -23,7 +23,8 @@ else:
     print("Not a Palindrome")
 
 ## Output
-![Uploading image.png…]()
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b5363b21-4ab7-47ee-955f-d13396338d50" />
+
 
 ## Result
 Thus, the Python program to check whether the string "google" is a palindrome or not was executed successfully.
